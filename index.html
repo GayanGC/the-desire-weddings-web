@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Desire Events – Luxury Wedding & Event Management</title>
+  <meta name="description" content="The Desire Events – Premium luxury wedding and event management in Colombo and Anuradhapura. We craft unforgettable, floating moments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">The Desire Events</a>
+    <ul class="nav-links">
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact" class="nav-cta">Inquire</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/hero_wedding_bg_1778359327221.png" alt="Luxury wedding venue" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Floating bubbles canvas -->
+    <canvas class="bubbles-canvas" id="bubblesCanvas"></canvas>
+
+    <!-- Floating petals -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2018 · Colombo & Anuradhapura</p>
+      <h1 class="hero-headline">Beyond Ordinary.<br /><em>Create Floating Moments.</em></h1>
+      <p class="hero-sub">Luxury Wedding &amp; Event Management. We create unforgettable experiences<br />in Colombo and Anuradhapura.</p>
+      <a href="#contact" class="btn-hero" id="heroBtn">Book Your Dream Event</a>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Luxury Weddings</span><span class="dot">✦</span>
+      <span>Garden Ceremonies</span><span class="dot">✦</span>
+      <span>Corporate Events</span><span class="dot">✦</span>
+      <span>Engagement Parties</span><span class="dot">✦</span>
+      <span>Traditional Mandaps</span><span class="dot">✦</span>
+      <span>Destination Weddings</span><span class="dot">✦</span>
+      <span>Luxury Weddings</span><span class="dot">✦</span>
+      <span>Garden Ceremonies</span><span class="dot">✦</span>
+      <span>Corporate Events</span><span class="dot">✦</span>
+      <span>Engagement Parties</span><span class="dot">✦</span>
+      <span>Traditional Mandaps</span><span class="dot">✦</span>
+      <span>Destination Weddings</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro section-pad">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-text reveal">
+          <span class="section-label">Our Philosophy</span>
+          <h2>Every detail,<br /><em>weightlessly perfect.</em></h2>
+          <p>At The Desire Events, we believe the finest moments in life should feel effortless — as though they exist in a world where beauty defies gravity. From the grandeur of Colombo's most prestigious venues to the lush serenity of Anuradhapura's gardens, we orchestrate every element with surgical precision and poetic grace.</p>
+          <a href="#services" class="btn-text">Explore Services →</a>
+        </div>
+        <div class="intro-stats reveal">
+          <div class="stat">
+            <span class="stat-num">320<em>+</em></span>
+            <span class="stat-label">Events Crafted</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">8<em>+</em></span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Prime Locations</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">98<em>%</em></span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section-pad" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Work</span>
+        <h2>Moments that<br /><em>defy the ordinary.</em></h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item large reveal" data-delay="0">
+          <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/portfolio_colombo_reception_1778359349558.png" alt="Modern Colombo Reception" loading="lazy" />
+          <div class="portfolio-caption">
+            <span class="p-type">Grand Reception</span>
+            <span class="p-location">Colombo, LK</span>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-delay="100">
+          <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/portfolio_couple_portrait_1778359433677.png" alt="Couple Portrait" loading="lazy" />
+          <div class="portfolio-caption">
+            <span class="p-type">Bridal Portrait</span>
+            <span class="p-location">Anuradhapura, LK</span>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-delay="150">
+          <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/portfolio_mandap_ceremony_1778359396055.png" alt="Traditional Mandap Ceremony" loading="lazy" />
+          <div class="portfolio-caption">
+            <span class="p-type">Traditional Mandap</span>
+            <span class="p-location">Anuradhapura, LK</span>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-delay="200">
+          <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/portfolio_table_decor_1778359417012.png" alt="Luxury Table Decor" loading="lazy" />
+          <div class="portfolio-caption">
+            <span class="p-type">Décor &amp; Styling</span>
+            <span class="p-location">Colombo, LK</span>
+          </div>
+        </div>
+        <div class="portfolio-item wide reveal" data-delay="250">
+          <img src="C:/Users/gayan/.gemini/antigravity/brain/9a504239-f072-4dc5-90a6-3a8e8e7ff395/portfolio_garden_wedding_1778359371576.png" alt="Outdoor Garden Wedding" loading="lazy" />
+          <div class="portfolio-caption">
+            <span class="p-type">Outdoor Garden Wedding</span>
+            <span class="p-location">Anuradhapura, LK</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section-pad" id="services">
+    <div class="services-bg-orb orb-1"></div>
+    <div class="services-bg-orb orb-2"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Offer</span>
+        <h2>Services that<br /><em>elevate everything.</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card float-card float-1 reveal" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 4C13 4 4 13 4 24s9 20 20 20 20-9 20-20S35 4 24 4z"/>
+              <path d="M24 14v10l6 6"/>
+              <path d="M8 24h4M36 24h4M24 8v4M24 36v4"/>
+            </svg>
+          </div>
+          <h3>Full Event Management</h3>
+          <p>End-to-end orchestration of your entire event — from venue curation and vendor coordination to day-of logistics and seamless execution. You dream, we deliver.</p>
+          <ul class="service-list">
+            <li>Venue scouting &amp; booking</li>
+            <li>Vendor management</li>
+            <li>Timeline &amp; logistics</li>
+            <li>Day-of coordination</li>
+          </ul>
+          <a href="#contact" class="btn-card">Learn More</a>
+        </div>
+
+        <div class="service-card float-card float-2 reveal" data-delay="150">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="10" width="36" height="28" rx="3"/>
+              <circle cx="24" cy="24" r="7"/>
+              <circle cx="24" cy="24" r="3"/>
+              <path d="M38 14h2M38 17h2"/>
+            </svg>
+          </div>
+          <h3>Photography &amp; Cinematography</h3>
+          <p>Cinematic storytelling that captures every heartbeat. Our award-winning team frames your story with artistry that lasts a lifetime.</p>
+          <ul class="service-list">
+            <li>Pre-wedding shoots</li>
+            <li>4K cinematic films</li>
+            <li>Same-day edits</li>
+            <li>Aerial drone coverage</li>
+          </ul>
+          <a href="#contact" class="btn-card">Learn More</a>
+        </div>
+
+        <div class="service-card float-card float-3 reveal" data-delay="300">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 8c-2 5-8 8-8 14a8 8 0 0016 0c0-6-6-9-8-14z"/>
+              <path d="M20 34c0 3 1.5 5 4 6 2.5-1 4-3 4-6"/>
+              <path d="M12 20c-3 1-5 3-5 6M36 20c3 1 5 3 5 6"/>
+            </svg>
+          </div>
+          <h3>Décor &amp; Styling</h3>
+          <p>Transforming spaces into dreamscapes. From minimalist modern to lush floral abundance, our styling team creates breathtaking environments tailored to your vision.</p>
+          <ul class="service-list">
+            <li>Floral arrangements</li>
+            <li>Lighting design</li>
+            <li>Mandap &amp; arch design</li>
+            <li>Table styling</li>
+          </ul>
+          <a href="#contact" class="btn-card">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Client Stories</span>
+        <h2>Weightless<br /><em>praise.</em></h2>
+      </div>
+    </div>
+    <div class="testimonials-track-wrapper">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-bubble">
+          <div class="bubble-quote">"</div>
+          <p>Absolutely magical! Every single detail was beyond what we imagined. Our guests are still talking about it months later.</p>
+          <div class="bubble-author">
+            <strong>Nishani &amp; Kaveen</strong>
+            <span>Colombo</span>
+          </div>
+        </div>
+        <div class="testimonial-bubble">
+          <div class="bubble-quote">"</div>
+          <p>Our wedding was a dream come true. The Desire Events team handled everything flawlessly — we didn't stress for a single moment.</p>
+          <div class="bubble-author">
+            <strong>Priya &amp; Roshan</strong>
+            <span>Anuradhapura</span>
+          </div>
+        </div>
+        <div class="testimonial-bubble">
+          <div class="bubble-quote">"</div>
+          <p>The décor took our breath away. Pure artistry. I've never seen a mandap so beautifully crafted. Worth every penny and more.</p>
+          <div class="bubble-author">
+            <strong>Dilani &amp; Chamara</strong>
+            <span>Colombo</span>
+          </div>
+        </div>
+        <div class="testimonial-bubble">
+          <div class="bubble-quote">"</div>
+          <p>From our first call to the final dance, they made us feel like royalty. The photography is cinematic — like a Netflix film.</p>
+          <div class="bubble-author">
+            <strong>Amara &amp; Sanjay</strong>
+            <span>Anuradhapura</span>
+          </div>
+        </div>
+        <div class="testimonial-bubble">
+          <div class="bubble-quote">"</div>
+          <p>Exceptional professionalism. The garden setup was ethereal — fairy lights, fresh florals, and an atmosphere that felt like a fairy tale.</p>
+          <div class="bubble-author">
+            <strong>Thilini &amp; Dilan</strong>
+            <span>Colombo</span>
+          </div>
+        </div>
+        <!-- Clones for infinite loop -->
+        <div class="testimonial-bubble clone">
+          <div class="bubble-quote">"</div>
+          <p>Absolutely magical! Every single detail was beyond what we imagined. Our guests are still talking about it months later.</p>
+          <div class="bubble-author"><strong>Nishani &amp; Kaveen</strong><span>Colombo</span></div>
+        </div>
+        <div class="testimonial-bubble clone">
+          <div class="bubble-quote">"</div>
+          <p>Our wedding was a dream come true. The Desire Events team handled everything flawlessly — we didn't stress for a single moment.</p>
+          <div class="bubble-author"><strong>Priya &amp; Roshan</strong><span>Anuradhapura</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section-pad" id="contact">
+    <div class="contact-bg-orb"></div>
+    <div class="container contact-container">
+      <div class="contact-left reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2>Let's create<br /><em>your moment.</em></h2>
+        <p>Whether you're planning an intimate ceremony or a grand celebration, our team is ready to make your vision a breathtaking reality.</p>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Colombo &amp; Anuradhapura, Sri Lanka</span>
+          </div>
+          <div class="contact-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 014.1 2a2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L10.09 9a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>+94 77 123 4567</span>
+          </div>
+          <div class="contact-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>hello@thedesireevents.lk</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrapper reveal" data-delay="100">
+        <div class="contact-panel" id="contactPanel">
+          <h3>Start Your Journey</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="eventType">Event Type</label>
+              <select id="eventType" name="eventType" required>
+                <option value="" disabled selected>Select event type</option>
+                <option>Wedding Ceremony</option>
+                <option>Grand Reception</option>
+                <option>Engagement Party</option>
+                <option>Corporate Event</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Event Date</label>
+              <input type="date" id="eventDate" name="eventDate" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Your Vision</label>
+              <textarea id="message" name="message" placeholder="Tell us about your dream event…" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">Inquire Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">The Desire Events</div>
+      <p class="footer-tagline">Creating floating moments since 2018.</p>
+      <div class="footer-links">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 The Desire Events. All rights reserved. Colombo &amp; Anuradhapura, Sri Lanka.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
