@@ -1,0 +1,22 @@
+[0] (88,38)<a class='nav-logo' href='#'>The Desire Events />
+[1] (711,38)<a href='#portfolio'>Portfolio />
+[2] (786,38)<a href='#services'>Services />
+[3] (854,38)<a href='#testimonials'>Stories />
+[4] (934,38)<a class='nav-cta' href='#contact'>Inquire />
+Get In Touch
+Let's create
+your moment.
+Whether you're planning an intimate ceremony or a grand celebration, our team is ready to make your vision a breathtaking reality.
+Colombo & Anuradhapura, Sri Lanka
++94 77 123 4567
+hello@thedesireevents.lk
+Start Your Journey
+[5] (713,296)<label >Full Name />
+[6] (713,349)<input id='name' placeholder='Your name' />
+[7] (713,418)<label >Event Type />
+[8] (713,471)<select id='eventType' />
+[9] (714,542)<label >Event Date />
+[10] (714,595)<input id='eventDate' />
+[11] (714,666)<label >Your Vision />
+[12] (714,760)<textarea id='message' placeholder='Tell us about your dream event…' />
+[13] (714,904)<button class='btn-submit' id='submitBtn'>Inquire Now />
